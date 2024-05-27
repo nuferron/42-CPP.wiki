@@ -2,7 +2,7 @@ The aim of this mini-project is to get introduced to casts in C++, their syntax,
 
 C++ supports 4 types of casts:
 
-* `static_cast`:  It will convert between built-in types, even when there is a loss of precision. In addition, the `static_cast` operator can also convert between related pointer types.
+* `static_cast`:  It will convert between built-in types, even when there is a loss of precision. It can also convert between related pointer types.
 
 * `const_cast`: It changes the _const-ness_ of the expression. It can make something _const_ what was not _const_ before, or it can make something volatile/changeable by getting rid of the _const_.
 
