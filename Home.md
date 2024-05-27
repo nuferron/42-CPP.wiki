@@ -1,0 +1,1 @@
+This project is a compilation of mini-projects that work as an introduction to Object-Oriented Programming. This introduction is done by learning C++ 98. Each mini-project focuses in a different concept.
