@@ -6,7 +6,7 @@ In this exercise, the aim is to understand what namespaces are and why are they 
 
 A namespace is an abstract container or environment that holds a set of identifiers, such as variable names, function names, or class names, and maps them to objects, ensuring that these identifiers are unique within the namespace. It helps to organize and manage the scope of these names, preventing naming conflicts in larger programs. For example, you could use two different functions named `putChar()`, as long as they belonged to different namespaces (p.e. `std::putChar()` and `myNamespace::putChar()`).
 
-## EX01
+## EX 01
 
 In this exercise, you are introduced to classes (how to declare them, what member functions are, access specifiers...), and, of course, to objects.
 
@@ -16,6 +16,6 @@ Imagine we have a public function. This means this function can be called from o
 
 The protected access specifier will be used and explained later, along with other concepts.
 
-## EX02
+## EX 02
 
 This exercise is a way to become more comfortable with the concepts learned in the previous exercise.
